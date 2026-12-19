@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Guardian Local Browser Companion",
+  "version": "1.0.0",
+  "description": "Share active website hostnames with Guardian on this computer while monitoring is running.",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "alarms",
+    "storage"
+  ],
+  "optional_permissions": [
+    "tabs"
+  ],
+  "optional_host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "Guardian Browser Companion",
+    "default_popup": "popup.html"
+  }
+}

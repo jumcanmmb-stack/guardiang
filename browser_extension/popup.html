@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardian Browser Companion</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <div class="brand-row">
+      <div class="mark" aria-hidden="true">◈</div>
+      <div>
+        <h1>Guardian</h1>
+        <p>Local browser companion</p>
+      </div>
+    </div>
+
+    <div class="status-card">
+      <span class="status-dot" id="statusDot"></span>
+      <div>
+        <strong id="statusTitle">Not connected</strong>
+        <p id="statusDescription">Pair with Guardian on this computer.</p>
+      </div>
+    </div>
+
+    <section class="pairing" id="pairingForm">
+      <label for="port">Guardian port</label>
+      <input id="port" inputmode="numeric" value="57318" autocomplete="off">
+      <label for="token">Pairing token</label>
+      <input id="token" type="password" autocomplete="off" spellcheck="false">
+      <button id="connectButton" class="primary">Connect</button>
+    </section>
+
+    <button id="disconnectButton" class="secondary" hidden>Disconnect</button>
+    <p class="privacy-note">Only the active website's hostname is shared with the Guardian app on this computer, and only while monitoring is active. Page contents, paths, and search terms are not sent.</p>
+    <p class="message" id="message" role="status"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
